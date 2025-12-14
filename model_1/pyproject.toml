@@ -1,0 +1,13 @@
+[project]
+name = "model-1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "model-2",
+    "requests>=2.32.5",
+]
+
+[tool.uv.sources]
+model-2 = { path = "../model_2" }
